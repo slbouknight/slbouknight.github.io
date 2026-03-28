@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Project Name — S. Bouknight</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="project.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ─── NAV ─────────────────────────────────────────────────── -->
+  <nav id="nav" class="scrolled">
+    <div class="nav-inner">
+      <a href="../index.html" class="nav-logo">SB<span class="accent">_</span></a>
+      <ul class="nav-links">
+        <li><a href="../index.html#about">About</a></li>
+        <li><a href="../index.html#resume">Resume</a></li>
+        <li><a href="../index.html#projects">Projects</a></li>
+        <li><a href="../index.html#contact">Contact</a></li>
+      </ul>
+      <button class="theme-toggle" aria-label="Toggle theme">
+        <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ─── PROJECT HEADER ───────────────────────────────────────── -->
+  <header class="project-header">
+    <div class="container">
+      <a href="../index.html#projects" class="back-link mono">← Projects</a>
+      <div class="project-meta-tags">
+        <span class="tag">Unreal Engine 5</span>
+        <span class="tag">C++</span>
+        <span class="tag">Simulation</span>
+      </div>
+      <h1>Synthetic Environment Pipeline</h1>
+      <p class="project-lead">
+        A procedural terrain and asset pipeline for rapid generation of high-fidelity
+        synthetic environments used in EO/IR sensor simulation and test.
+      </p>
+      <div class="project-meta-row mono">
+        <span>2023 — 2024</span>
+        <span class="sep">·</span>
+        <span>Aerospace &amp; Defense</span>
+        <span class="sep">·</span>
+        <span>Solo / Small Team</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- ─── PROJECT HERO IMAGE ───────────────────────────────────── -->
+  <div class="project-hero-img">
+    <div class="container">
+      <!-- Replace with an actual screenshot or render -->
+      <div class="img-placeholder mono">[ project screenshot / render ]</div>
+    </div>
+  </div>
+
+  <!-- ─── PROJECT BODY ─────────────────────────────────────────── -->
+  <main class="project-body">
+    <div class="container project-layout">
+
+      <!-- Main content -->
+      <article class="project-content">
+        <section class="project-section">
+          <h2>Overview</h2>
+          <p>
+            Replace this with a clear description of the project — what it is, what problem
+            it solved, and why it mattered. Write for a technical audience who may not know
+            your specific domain.
+          </p>
+          <p>
+            Keep it concrete. Describe the system, not just the goal.
+          </p>
+        </section>
+
+        <section class="project-section">
+          <h2>Technical Approach</h2>
+          <p>
+            Describe the architecture, key design decisions, and interesting technical
+            challenges. This is where you can go into depth — algorithms, data flow,
+            system integration, performance constraints.
+          </p>
+          <ul class="content-list">
+            <li>Key technical detail or decision</li>
+            <li>Another architecture point worth explaining</li>
+            <li>Any novel approaches or solutions</li>
+          </ul>
+        </section>
+
+        <section class="project-section">
+          <h2>Outcome</h2>
+          <p>
+            Results, metrics, lessons learned. What shipped, what changed, what you'd do
+            differently. Quantify impact where possible.
+          </p>
+        </section>
+      </article>
+
+      <!-- Sidebar -->
+      <aside class="project-sidebar">
+        <div class="sidebar-block">
+          <h3 class="mono">Tech Stack</h3>
+          <ul>
+            <li>Unreal Engine 5</li>
+            <li>C++ / Blueprints</li>
+            <li>Houdini (terrain)</li>
+            <li>Python (pipeline tooling)</li>
+            <li>DIS Protocol</li>
+          </ul>
+        </div>
+        <div class="sidebar-block">
+          <h3 class="mono">My Role</h3>
+          <ul>
+            <li>System architecture</li>
+            <li>Rendering pipeline</li>
+            <li>Client integration</li>
+          </ul>
+        </div>
+        <div class="sidebar-block">
+          <h3 class="mono">Links</h3>
+          <ul>
+            <!-- Add GitHub, paper, demo links etc if applicable -->
+            <li><span class="text-muted">Proprietary — no public repo</span></li>
+          </ul>
+        </div>
+      </aside>
+
+    </div>
+  </main>
+
+  <!-- ─── PROJECT NAV ───────────────────────────────────────────── -->
+  <nav class="project-nav-footer">
+    <div class="container project-nav-inner">
+      <a href="project-three.html" class="project-nav-link">
+        <span class="mono">← Previous</span>
+        <span>XR Training Simulation</span>
+      </a>
+      <a href="project-two.html" class="project-nav-link project-nav-link--next">
+        <span class="mono">Next →</span>
+        <span>Atmospheric Scattering</span>
+      </a>
+    </div>
+  </nav>
+
+  <footer>
+    <div class="container footer-inner">
+      <span class="mono footer-copy">© 2025 S. Bouknight</span>
+      <span class="mono footer-build">Built with HTML / CSS / JS</span>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

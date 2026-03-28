@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>S. Bouknight — Simulation Engineer</title>
+  <meta name="description" content="Modeling, simulation &amp; analysis engineer at Raytheon. Previously software developer at Oak Ridge National Laboratory building digital twins, XR tools, and HPC systems." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ─── NAV ─────────────────────────────────────────────────── -->
+  <nav id="nav">
+    <div class="nav-inner">
+      <span class="nav-logo"><span class="accent"></span></span>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="theme-toggle" aria-label="Toggle theme">
+        <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+      </button>
+      <button class="nav-menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ─── HERO ─────────────────────────────────────────────────── -->
+  <section id="hero">
+    <div class="hero-grid-overlay" aria-hidden="true"></div>
+    <div class="container hero-content">
+      <p class="hero-label mono">// modeling, simulation &amp; analysis</p>
+      <h1>Sedrick Bouknight</h1>
+      <p class="hero-sub">
+        Simulation engineer focused on physics-based modeling, digital twins, and GPU-accelerated computing —
+        bridging high-fidelity simulation with real-world system performance.<br />
+        Strong interests in game technologies, spatial computing, physical AI, neural rendering, and robot learning.
+      </p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#contact" class="btn btn-ghost">Get in Touch</a>
+      </div>
+      <div class="hero-meta mono">
+        <span>TUCSON, AZ</span>
+        <span class="sep">·</span>
+        <span id="local-time"></span>
+        <span class="sep">·</span>
+        <span>RAYTHEON · MS&amp;A ENG II</span>
+      </div>
+    </div>
+    <div class="scroll-indicator" aria-hidden="true">
+      <span class="mono">scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ─── ABOUT ────────────────────────────────────────────────── -->
+  <section id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-num mono">01</span>
+        <h2>About</h2>
+        <div class="section-rule"></div>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            I'm a modeling, simulation &amp; analysis engineer at Raytheon, building high-fidelity
+            simulations of autonomous systems — covering 6 DoF rigid body dynamics, radar and EO/IR
+            environments, state estimation, GNC integration, and GPU-accelerated Monte Carlo workflows.
+          </p>
+          <p>
+            Before that, I spent two years at Oak Ridge National Laboratory working on digital twins
+            of the Frontier exascale supercomputer: interactive 3D visualization in Unreal Engine and
+            NVIDIA Omniverse, OpenUSD scene pipelines, real-time telemetry integration, and XR
+            interfaces on HoloLens 2 and Apple Vision Pro. I also built geospatial simulation tools
+            in CesiumJS and React for national energy infrastructure analysis.
+          </p>
+          <p>
+            My foundation is a triple major in Applied Physics, Mathematics, and Chemistry from the
+            University of Arizona — which means I approach simulation problems from first principles
+            and care deeply about numerical correctness, not just working code.
+          </p>
+        </div>
+        <div class="about-aside">
+          <div class="skill-block">
+            <h3 class="mono">Domains</h3>
+            <ul>
+              <li>Modeling/simulation &amp; HPC (6 DoF, Monte Carlo)</li>
+              <li>Digital twins &amp; visual computing</li>
+              <li>XR development &amp; game engines </li>
+              <li>Computer graphics &amp; GPU programming</li>
+              <li>AI / ML &amp; reinforcement learning</li>
+              <li>Geospatial &amp; 3D scene pipelines</li>
+            </ul>
+          </div>
+          <div class="skill-block">
+            <h3 class="mono">Tools &amp; Tech</h3>
+            <ul>
+              <li>C++ / Python / C# / JavaScript</li>
+              <li>NVIDIA Omniverse / OpenUSD</li>
+              <li>Unreal Engine / Unity</li>
+              <li>CUDA / OpenGL / Vulkan / WebGL</li>
+              <li>React / CesiumJS</li>
+              <li>PyTorch / TensorFlow</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── PROJECTS ─────────────────────────────────────────────── -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-num mono">02</span>
+        <h2>Projects</h2>
+        <div class="section-rule"></div>
+      </div>
+      <div class="projects-grid">
+
+        <article class="project-card">
+          <div class="project-card-top">
+            <div class="project-tags">
+              <span class="tag">C++</span>
+              <span class="tag">CUDA</span>
+              <span class="tag">NVIDIA NSight</span>
+            </div>
+            <a href="https://github.com/slbouknight" class="project-link-icon" aria-label="View on GitHub" target="_blank" rel="noopener">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 13L13 3M13 3H7M13 3v6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+          <h3>Accelerated Ray Tracer</h3>
+          <p>Physically-based ray tracer with multi-sample anti-aliasing, depth-of-field via thin-lens camera, and PBR material models. Refactored from serial C++ to CUDA GPU execution — reduced render time for a sample scene from 5 hours to 30 seconds via NSight Compute profiling.</p>
+          <a href="https://github.com/slbouknight/accelerated-ray-tracer" class="project-read-more mono" target="_blank" rel="noopener">GitHub →</a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-card-top">
+            <div class="project-tags">
+              <span class="tag">C++</span>
+              <span class="tag">Python</span>
+              <span class="tag">OpenUSD</span>
+              <span class="tag">Omniverse</span>
+            </div>
+            <a href="https://exadigit.github.io/" class="project-link-icon" aria-label="View project" target="_blank" rel="noopener">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 13L13 3M13 3H7M13 3v6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+          <h3>ExaDigiT</h3>
+          <p>Open-source digital twin framework for exascale supercomputers, incorporating 3D assets, VR/AR capabilities, telemetry assimilation, power simulations, and cooling system control models. Partnered with Hewlett Packard Enterprise and NVIDIA. Won the 2025 R&amp;D 100 Award.</p>
+          <a href="https://exadigit.github.io/" class="project-read-more mono" target="_blank" rel="noopener">exadigit.github.io →</a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-card-top">
+            <div class="project-tags">
+              <span class="tag">Python</span>
+              <span class="tag">PyTorch</span>
+              <span class="tag">OpenAI Gym</span>
+            </div>
+            <a href="https://github.com/slbouknight/doom-deep-qlearning-agent" class="project-link-icon" aria-label="View on GitHub" target="_blank" rel="noopener">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 13L13 3M13 3H7M13 3v6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+          <h3>Doom Deep Q-Learning Agent</h3>
+          <p>Deep Q-Learning agent trained to play Doom within the OpenAI Gym framework. Implements experience replay and reinforcement learning techniques to build a proficient game-playing policy from raw environment observations.</p>
+          <a href="https://github.com/slbouknight/doom-deep-qlearning-agent" class="project-read-more mono" target="_blank" rel="noopener">GitHub →</a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-card-top">
+            <div class="project-tags">
+              <span class="tag">Python</span>
+              <span class="tag">TensorFlow</span>
+              <span class="tag">OpenCV</span>
+            </div>
+            <a href="https://github.com/slbouknight" class="project-link-icon" aria-label="View on GitHub" target="_blank" rel="noopener">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 13L13 3M13 3H7M13 3v6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+          <h3>Deep Learning Facial Recognition</h3>
+          <p>Real-time facial location, expression classification, and recognition pipeline. Applied transfer learning and hyperparameter tuning on open-source neural networks to exceed 75% accuracy across diverse recognition tasks.</p>
+          <span class="project-read-more mono">Apr – May 2023</span>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── RESUME ───────────────────────────────────────────────── -->
+  <section id="resume">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-num mono">03</span>
+        <h2>Resume</h2>
+        <div class="section-rule"></div>
+      </div>
+
+      <!-- Experience -->
+      <div class="resume-group">
+        <h3 class="resume-group-label mono">// experience</h3>
+        <div class="timeline">
+
+          <div class="timeline-entry">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <div>
+                  <p class="timeline-role">Modeling Simulation &amp; Analysis Engineer II</p>
+                  <p class="timeline-org">Raytheon &nbsp;·&nbsp; Tucson, AZ</p>
+                </div>
+                <span class="timeline-date mono">Feb 2026 — Present</span>
+              </div>
+              <ul class="timeline-bullets">
+                <li>Develop high-fidelity simulations and models for autonomous systems incorporating 6 DoF rigid body dynamics, radar &amp; EO/IR environments, state estimation, and control algorithms.</li>
+                <li>Design and implement modular architectures integrating subsystem dynamics, environmental effects, and sensor simulation, leveraging Monte Carlo methods, numerical analysis, and GPU-accelerated HPC workflows.</li>
+                <li>Collaborate with GNC and signal processing engineers to integrate models, sensors, actuators, and controllers, ensuring accurate algorithm behavior across software and hardware-in-the-loop setups.</li>
+                <li>Leverage digital twins for virtual prototyping, performance assessment, and system testing using simulation outputs for rigorous verification and validation.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline-entry">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <div>
+                  <p class="timeline-role">Software Developer II</p>
+                  <p class="timeline-org">Oak Ridge National Laboratory &nbsp;·&nbsp; Oak Ridge, TN</p>
+                </div>
+                <span class="timeline-date mono">May 2025 — Feb 2026</span>
+              </div>
+              <ul class="timeline-bullets">
+                <li>Developed interactive 3D geospatial visualization and simulation tools using CesiumJS and React, enabling real-time analysis of datacenter feasibility and national energy infrastructure.</li>
+                <li>Designed a modular layer and rendering system supporting dynamic entities, contextual overlays, and scalable data pipelines mapping complex spatial datasets into responsive 3D environments.</li>
+                <li>Engineered full-stack, production-ready applications integrating backend services, REST APIs, and 3D frontend visualization.</li>
+                <li>Collaborated with multidisciplinary teams to transform research data and simulation outputs into interactive visual experiences supporting large-scale decision-making and infrastructure planning.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline-entry">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <div>
+                  <p class="timeline-role">Software Developer I</p>
+                  <p class="timeline-org">Oak Ridge National Laboratory &nbsp;·&nbsp; Oak Ridge, TN</p>
+                </div>
+                <span class="timeline-date mono">Dec 2023 — May 2025</span>
+              </div>
+              <ul class="timeline-bullets">
+                <li>Implemented interactive digital twins of the Frontier supercomputer and other HPC systems using Unreal Engine C++ and NVIDIA Omniverse Kit extensions, integrating real-time telemetry with XR interfaces on HoloLens 2 and Apple Vision Pro.</li>
+                <li>Developed a custom USD generation library to automate data center scene construction — supporting variant sets, metadata organization, and rack-level modeling. Leveraged in both NVIDIA Omniverse and Blender workflows for scalable 3D scene authoring.</li>
+                <li>Built automation pipelines for large-scale OpenUSD scene composition, enabling procedural instancing, hierarchical scene traversal, and metadata-driven layout generation for digital twin environments.</li>
+                <li>Integrated thermofluid and power simulation models into a unified Python digital-twin framework, enabling system-level performance visualization and optimization.</li>
+                <li>Contributed to the ExaDigiT ecosystem via scene orchestration tools, runtime monitoring extensions, and XR data visualization modules to accelerate human–machine interaction in HPC operations.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline-entry">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <div>
+                  <p class="timeline-role">Software Engineering Intern</p>
+                  <p class="timeline-org">Tech Core &nbsp;·&nbsp; Tucson, AZ</p>
+                </div>
+                <span class="timeline-date mono">Jun 2022 — Aug 2022</span>
+              </div>
+              <ul class="timeline-bullets">
+                <li>Developed immersive VR experiences focused on visualizing environmental effects on agriculture over time.</li>
+                <li>Imported 3D assets and Quixel Megascans; used Blueprint scripting and C++ in Unreal Engine for development on the Meta Quest 2.</li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Education -->
+      <div class="resume-group">
+        <h3 class="resume-group-label mono">// education</h3>
+        <div class="timeline">
+          <div class="timeline-entry">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <div>
+                  <p class="timeline-role">B.S. Applied Physics, Mathematics, Chemistry (Triple Major)</p>
+                  <p class="timeline-org">University of Arizona &nbsp;·&nbsp; Minors: Computer Science, Economics</p>
+                </div>
+                <span class="timeline-date mono">Aug 2018 — Dec 2022</span>
+              </div>
+              <ul class="timeline-bullets">
+                <li>Relevant coursework: Artificial Intelligence, Machine Learning, Neural Networks, Partial Differential Equations, Thermodynamics, Stochastic Processes, Numerical Methods, Data Structures &amp; Algorithms, Computational Physics.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Publications -->
+      <div class="resume-group">
+        <h3 class="resume-group-label mono">// publications</h3>
+        <div class="timeline">
+
+          <div class="timeline-entry">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <p class="timeline-role">Implementing Immersive Analytics for Digital Twins in Data Centers</p>
+              <p class="timeline-org">Dhakal, A., Prakash, P., Hong Enriquez, R. P., Dykes, T., <strong>Bouknight, S.</strong>, et al.</p>
+              <p class="timeline-org mono" style="margin-top:0.25rem;">2025 IEEE International Symposium on Emerging Metaverse (ISEMV) &nbsp;·&nbsp; Honolulu, HI &nbsp;·&nbsp; Oct. 2025</p>
+            </div>
+          </div>
+
+          <div class="timeline-entry">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <p class="timeline-role">A Digital Twin Framework for Liquid-Cooled Supercomputers as Demonstrated at Exascale</p>
+              <p class="timeline-org">Brewer, W., Maiterth, M., Kumar, V., Wojda, R., <strong>Bouknight, S.</strong>, et al.</p>
+              <p class="timeline-org mono" style="margin-top:0.25rem;">SC'24 — International Conference for High Performance Computing &nbsp;·&nbsp; Atlanta, GA &nbsp;·&nbsp; Nov. 2024 &nbsp;·&nbsp; DOI: 10.1109/SC41406.2024.00029</p>
+            </div>
+          </div>
+
+          <div class="timeline-entry">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <p class="timeline-role">Visualizing an Exascale Data Center Digital Twin: Considerations, Challenges and Opportunities</p>
+              <p class="timeline-org">Maiterth, M., Brewer, W., De Wet, D., Greenwood, S., Kumar, V., Hines, J., <strong>Bouknight, S.</strong>, et al.</p>
+              <p class="timeline-org mono" style="margin-top:0.25rem;">2024 IEEE Visualization and Visual Analytics (VIS) &nbsp;·&nbsp; St. Pete Beach, FL &nbsp;·&nbsp; Oct. 2024 &nbsp;·&nbsp; DOI: 10.1109/VIS55277.2024.00012</p>
+            </div>
+          </div>
+
+          <div class="timeline-entry">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <p class="timeline-role">Dynamic Modeling of Power Conversion Stages for an Exascale Supercomputer</p>
+              <p class="timeline-org">Wojda, R. P., Maiterth, M., <strong>Bouknight, S.</strong>, and Brewer, W.</p>
+              <p class="timeline-org mono" style="margin-top:0.25rem;">2024 IEEE Energy Conversion Congress and Exposition (ECCE) &nbsp;·&nbsp; Phoenix, AZ &nbsp;·&nbsp; DOI: 10.1109/ECCE55643.2024.10861715</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Awards & Certifications -->
+      <div class="resume-group">
+        <h3 class="resume-group-label mono">// awards &amp; certifications</h3>
+        <div class="timeline">
+
+          <div class="timeline-entry">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <div>
+                  <p class="timeline-role">R&amp;D 100 Award &nbsp;·&nbsp; Software/Services Category</p>
+                  <p class="timeline-org">R&amp;D World — ExaDigiT Digital Twin Framework, co-developed with Hewlett Packard Enterprise</p>
+                </div>
+                <span class="timeline-date mono">2025</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-entry">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <div>
+                  <p class="timeline-role">OpenUSD Development Certification</p>
+                  <p class="timeline-org">NVIDIA</p>
+                </div>
+                <span class="timeline-date mono">2026</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-entry">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <div>
+                  <p class="timeline-role">AI Professional Program</p>
+                  <p class="timeline-org">Stanford University School of Engineering</p>
+                </div>
+                <span class="timeline-date mono">2025</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-entry">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <div>
+                  <p class="timeline-role">Hands-on HPC Certification</p>
+                  <p class="timeline-org">Oak Ridge Leadership Computing Facility</p>
+                </div>
+                <span class="timeline-date mono">2024</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-entry">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <div>
+                  <p class="timeline-role">Certified AI Engineer</p>
+                  <p class="timeline-org">United States Artificial Intelligence Institute</p>
+                </div>
+                <span class="timeline-date mono">2023</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="resume-cta">
+        <a href="assets/bouknight-resume.pdf" class="btn btn-ghost" download>
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+            <path d="M7 1v8M4 6l3 3 3-3M2 11h10" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          Download PDF
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── CONTACT ──────────────────────────────────────────────── -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-num mono">04</span>
+        <h2>Contact</h2>
+        <div class="section-rule"></div>
+      </div>
+      <div class="contact-layout">
+        <div class="contact-text">
+          <p>
+            I'm open to conversations about simulation, autonomous systems, digital twins,
+            HPC visualization, or anything at the intersection of physics and software.
+          </p>
+          <p class="mono contact-email">
+            <a href="mailto:sedrick@bouknight.io">sedrick@bouknight.io</a>
+          </p>
+        </div>
+        <div class="contact-links">
+          <a href="https://linkedin.com/in/sedrick-bouknight" class="contact-link" target="_blank" rel="noopener">
+            <span class="mono">01</span> LinkedIn
+            <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 10L10 2M10 2H5M10 2v5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a href="https://github.com/slbouknight" class="contact-link" target="_blank" rel="noopener">
+            <span class="mono">02</span> GitHub
+            <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 10L10 2M10 2H5M10 2v5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a href="assets/bouknight-resume.pdf" class="contact-link" download>
+            <span class="mono">03</span> Resume PDF
+            <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M6 1v7M3 5l3 3 3-3M1 9h10" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── FOOTER ───────────────────────────────────────────────── -->
+  <footer>
+    <div class="container footer-inner">
+      <span class="mono footer-copy">© 2026 Sedrick Bouknight</span>
+      <span class="mono footer-build">Built with HTML / CSS / JS</span>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
